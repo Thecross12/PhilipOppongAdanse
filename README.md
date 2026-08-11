@@ -88,7 +88,7 @@ Documenting each case as I go, acquisition and hash verification, chain of custo
 
 ---
 
-*Nothing on a device is truly silent. I'm just listeningit.*
+*Nothing on a device is truly silent. I'm just listening.*
 
 <div align="center">
 
