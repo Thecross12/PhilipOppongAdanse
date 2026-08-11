@@ -88,7 +88,7 @@ Documenting each case as I go, acquisition and hash verification, chain of custo
 
 ---
 
-*Every artifact tells a story. I'm just here to read it.*
+*Nothing on a device is truly silent. I'm just listeningit.*
 
 <div align="center">
 
