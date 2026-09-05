@@ -32,8 +32,10 @@ My interests span computer forensics, mobile device forensics, memory analysis, 
 | -------- | -------- | -------- | -------- |
 | Licensed Digital Forensics Professional | Cyber Security Authority, Ghana | May 2026 | CSA/572/3GA/823-46470 |
 | Certified Computer Forensics Analyst (Completion) | eSecurity Institute | Jun 2026 | https://app.esecurityinstitute.com/certificates/nhbwfzvj4g |
-| Digital Forensics And Investigations | Hive Consult | March | Reference NO: HIVE-473386 |
+| Digital Forensics And Investigations | Hive Consult | March 2026 | Reference NO: HIVE-473386 |
 | Security + | Comptia | In progress | -- |
+| Cyber Crime | UNODC | September 2026 | code no: 2867720760PA |
+
 
 <div align="center">
 
